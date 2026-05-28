@@ -1,0 +1,10 @@
+{
+  "button.login": "Войти",
+  "card.description": "Нет учетной записи?",
+  "checkbox.rememberMe": "Запомнить меня",
+  "input.email.placeholder": "Адрес эл. почты",
+  "input.password.placeholder": "Пароль",
+  "link.recovery": "Забыли пароль?",
+  "link.register": "Зарегистрируйтесь",
+  "popover.rememberMe": "Выберите, чтобы сохранить данные аккаунта для быстрого входа на этом устройстве."
+}

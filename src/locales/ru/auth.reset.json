@@ -1,0 +1,7 @@
+{
+  "button.reset": "Сбросить пароль",
+  "card.description": "Пожалуйста, введите код подтверждения, который был отправлен на указанный адрес эл. почты или номер телефона",
+  "input.code.placeholder": "Код подтверждения",
+  "input.confirm.placeholder": "Подтверждение пароля",
+  "input.password.placeholder": "Новый пароль"
+}

@@ -1,0 +1,9 @@
+.Logo {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  overflow: hidden;
+  padding: 10px;
+  transition: all 0.2s, background 0s;
+}

@@ -1,0 +1,14 @@
+{
+  "button.register": "Зарегистрироваться",
+  "card.description": "Уже есть учетная запись?",
+  "checkbox.agreement": "Регистрируясь, вы соглашаетесь с",
+  "input.confirm.placeholder": "Подтверждение пароля",
+  "input.email.placeholder": "Адрес эл. почты",
+  "input.password.placeholder": "Пароль",
+  "input.username.placeholder": "Имя пользователя",
+  "link.cookies": "Политикой использования файлов cookie",
+  "link.login": "Войти",
+  "link.privacy": "Политикой конфиденциальности",
+  "link.terms": "Условиями использования",
+  "span.andAlso": "а также"
+}

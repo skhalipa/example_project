@@ -1,0 +1,14 @@
+.AppContent {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  transition: all 0.2s, background 0s;
+  overflow: hidden;
+
+  &Page {
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+  }
+}
+
